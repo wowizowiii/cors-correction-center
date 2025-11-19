@@ -1,0 +1,49 @@
+{
+	"manifest_version": 3,
+	"name": "CORS Correction Center",
+	"version": "0.1.0",
+	// Required for Chrome Web Store
+	"description": "Fix CORS Missing Allow Origin",
+	"icons": {
+		// Firefox recommends 32 (add-ons manager)
+		"32": "icon32.png",
+		// Chrome recommends 48 (extension management page) and 128 (Chrome Web Store)
+		"48": "icon48.png",
+		"128": "icon128.png"
+	},
+	// Where All Miracles Begin
+	"declarative_net_request": {
+		"rule_resources": [
+			{
+				"id": "fix_cors",
+				"path": "fix_cors.json",
+				"enabled": true
+			}
+		]
+	},
+	"permissions": [
+		"declarativeNetRequest"
+	],
+	"host_permissions": [
+		"https://bluearchive.nexon.com/*",
+		"https://nxm-clw-cdn.dn.nexoncdn.co.kr/*"
+	],
+	// Chrome Only
+	"minimum_chrome_version": "88",
+	// Firefox Only
+	"browser_specific_settings": {
+		"gecko": {
+			"id": "@AetharNet.WebExt.BlueArchive.CCC",
+			"strict_min_version": "113.0",
+			// Required to publish to AMO after November 3, 2025
+			"data_collection_permissions": {
+				"required": [
+					"none"
+				]
+			}
+		},
+		"gecko_android": {
+			"strict_min_version": "113.0"
+		}
+	}
+}

@@ -1,0 +1,33 @@
+[
+	{
+		"id": 1,
+		"priority": 1,
+		"action": {
+			"type": "modifyHeaders",
+			"responseHeaders": [
+				{
+					"header": "Access-Control-Allow-Origin",
+					"value": "https://bluearchive.nexon.com",
+					"operation": "set"
+				}
+			]
+		},
+		"condition": {
+			"domainType": "thirdParty",
+			"initiatorDomains": [
+				"bluearchive.nexon.com"
+			],
+			"requestDomains": [
+				"nxm-clw-cdn.dn.nexoncdn.co.kr"
+			],
+			"requestMethods": [
+				"get"
+			],
+			"resourceTypes": [
+				"font",
+				"image",
+				"xmlhttprequest"
+			]
+		}
+	}
+]
