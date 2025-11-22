@@ -3,6 +3,9 @@
 Game not starting? That's thanks to our good old friend, **[CORS Missing Allow Origin](https://developer.mozilla.org/docs/Web/HTTP/Guides/CORS/Errors/CORSMissingAllowOrigin)**.  
 Fear not, however: WE'RE CCC! We'll set you back on track in no time!
 
+[![Download for Chrome](.github/badges/chrome.png)](https://chromewebstore.google.com/detail/cors-correction-center/mfflobipnocccebdekanhmpgnnecodfk)
+[![Download for Firefox](.github/badges/firefox.png)](https://addons.mozilla.org/firefox/addon/cors-correction-center/)
+
 ## Why?
 
 The gist of it is:
